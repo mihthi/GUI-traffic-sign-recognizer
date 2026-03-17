@@ -1,0 +1,7 @@
+{
+  "name": "Traffic Sign Recognizer",
+  "description": "A modern web application for real-time traffic sign recognition using device camera.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
